@@ -40,6 +40,9 @@ N/A
 # Source Code Organization
 Source code of this project is [here](https://github.com/cu-ecen-aeld/final-project-shotaro12oyama)
 
+# Team Project Member(s)
+I will be working this project by myself.
+
 # Schedule Page
 Shedule is [here](https://github.com/users/shotaro12oyama/projects/1).
 
