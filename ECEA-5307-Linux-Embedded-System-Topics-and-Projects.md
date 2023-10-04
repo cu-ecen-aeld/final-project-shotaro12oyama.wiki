@@ -17,7 +17,7 @@ Target Build System is buildroot.
 
 # Hardware Platform
 1. I am using Rapsberry pi. Refer to the detais are [here](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support). 
-2. I am using Pmod HYGRO as a temperature and humidity sensor [here] (https://digilent.com/reference/pmod/pmodhygro/start?redirect=1).
+2. I am using Pmod HYGRO as a temperature and humidity sensor [here](https://digilent.com/reference/pmod/pmodhygro/start?redirect=1).
 
 # Open Source Projects Used
 1. [Linux source code tree](https://github.com/torvalds/linux)
