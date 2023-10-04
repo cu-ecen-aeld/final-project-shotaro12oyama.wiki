@@ -9,7 +9,7 @@ My project aim at tracking the weather information in the park periodically, the
 + Write a user application to record the log of sensor information periodically
 
 ## Block Diagram
-![Block Diagram](https://github.com/shotaro12oyama/final-project-assignment-shotaro12oyama/blob/main/Block.jpeg)
+![Block Diagram](https://github.com/shotaro12oyama/final-project-assignment-shotaro12oyama/blob/main/Block.jpg)
 
 
 # Target Build System
