@@ -46,3 +46,6 @@ I will be working this project by myself.
 # Schedule Page
 Shedule is [here](https://github.com/users/shotaro12oyama/projects/1).
 
+# Progress
++ I completed setup Buidroot repository
++ I bought Raspberry pi and Pmod HYRGO
