@@ -2,10 +2,11 @@
 ## Motivation
 I worry about my kids play outside in extreme hot summer.
 My project aim at tracking the weather information in the park periodically, then find if it is safe.
+So I would like to make the device which can record the temperature and humidity of its location, and send to the cloud service in order to be checked the record remotely. At this time, project schedule and my resource are limited, I would like to focus on configuring the device, sensor, OS build and device driver. 
 
 ## Project Goals
 + Build a custom build root image for the Rapsberry pi
-+ Write a custom I2C driver to communicate the temperature sensor and so on.
++ Write a custom I2C driver to communicate the temperature & humidity sensor.
 + Write a user application to record the log of sensor information periodically
 
 ## Block Diagram
@@ -25,13 +26,12 @@ Target Build System is buildroot.
 
 # Previously Discussed Content
 1. Device Driver development - Lectures, Assignment (7-9), Linux Device Drivers, 3rd Edition, Jonathan Corbet, Alessandro Rubini.
-2. Socket programming - Lectures, Assignment (4-9), Linux System Programming, 2nd Edition, Robert love
-3. Building Linux kernel and image with buildroot - Lectures, Assignment 4,5,7,8
+2. Building Linux kernel and image with buildroot - Lectures, Assignment 4,5,7,8
 
 
 # New Content
 + Buildroot build for Raspberry Pi
-+ Temperature sensors configuration
++ Temperature & Humidity sensors configuration
 + I2C custom driver and device tree configuration
 
 # Shared Material
@@ -45,7 +45,3 @@ I will be working this project by myself.
 
 # Schedule Page
 Shedule is [here](https://github.com/users/shotaro12oyama/projects/1).
-
-# Progress
-+ I completed setup Buidroot repository
-+ I bought Raspberry pi and Pmod HYRGO
