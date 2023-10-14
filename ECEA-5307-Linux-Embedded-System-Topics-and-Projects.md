@@ -24,6 +24,7 @@ Target Build System is buildroot.
 1. [Linux source code tree](https://github.com/torvalds/linux)
 2. [Raspberry Pi](https://www.raspberrypi.com/)
 3. [HDC100x sensor driver](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/drivers/iio/humidity/hdc100x.c) 
+4. [Industrial IIO](https://github.com/analogdevicesinc/libiio/tree/main)
 
 # Previously Discussed Content
 1. Device Driver development - Lectures, Assignment (7-9), Linux Device Drivers, 3rd Edition, Jonathan Corbet, Alessandro Rubini.
@@ -34,6 +35,7 @@ Target Build System is buildroot.
 + Buildroot build for Raspberry Pi
 + Temperature & Humidity sensors configuration
 + I2C custom driver and device tree configuration
++ Industrial IIO configuration
 
 # Shared Material
 N/A
