@@ -41,7 +41,8 @@ Target Build System is buildroot.
 N/A
 
 # Source Code Organization
-Source code of this project is [here](https://github.com/cu-ecen-aeld/final-project-shotaro12oyama)
++ Source code of this project is [here](https://github.com/cu-ecen-aeld/final-project-shotaro12oyama)
++ Also, I utilized the course repository for driver development [here](https://github.com/cu-ecen-aeld/assignments-3-and-later-shotaro12oyama.git)
 
 # Team Project Member(s)
 I will be working this project by myself.
