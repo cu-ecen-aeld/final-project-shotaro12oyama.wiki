@@ -1,6 +1,5 @@
 # Overview
-
-This page provide's an overview of <studentname's> contribution to the AESD Final Project <Projectname>
+This page provides an overview of Shotaro Oyama's AESD Final Project, to create remote temperature and humidity information collector (I called temp_collector).
 
 # Video Outline
 See <TODO: insert link to video>
