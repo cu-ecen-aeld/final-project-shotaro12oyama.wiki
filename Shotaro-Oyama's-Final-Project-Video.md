@@ -2,7 +2,7 @@
 This page provides an overview of Shotaro Oyama's AESD Final Project, to create remote temperature and humidity information collector (I called temp_collector).
 
 # Video Outline
-[See](https://drive.google.com/file/d/1XWznJC8HpvY5y9I7gI15bpGxQQRI5a4k/view?usp=drive_link) 
+[Demo Video](https://drive.google.com/file/d/1XWznJC8HpvY5y9I7gI15bpGxQQRI5a4k/view?usp=drive_link) 
 
 The video demonstrates:
 * Overview of temp_collector
